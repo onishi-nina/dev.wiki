@@ -16,8 +16,8 @@
 ## プラグインのインストール
 
 以下がダウンロードURL
+
 <a href="https://www.concrete5.org/marketplace/addons/custom-export-import">Custom Export-Import</a>
-[Custom Export-Import](https://www.concrete5.org/marketplace/addons/custom-export-import){:target="_blank"}
 
 「Free Add」→「Checkout」に移動。
 
