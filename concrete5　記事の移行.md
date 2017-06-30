@@ -17,7 +17,7 @@
 
 以下がダウンロードURL
 
-<a href="https://www.concrete5.org/marketplace/addons/custom-export-import" target="_blank">Custom Export-Import</a>
+<a href="https://www.concrete5.org/marketplace/addons/custom-export-import" target="_top">Custom Export-Import</a>
 
 「Free Add」→「Checkout」に移動。
 
